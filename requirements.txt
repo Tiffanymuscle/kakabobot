@@ -1,0 +1,5 @@
+flask
+yahooquery
+pykrx
+pandas
+gunicorn
